@@ -1,6 +1,6 @@
 {
   "name": "korean-verification-packages",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "경력 검증, 운전직 채용, 사업자 대출, 개인회생, 연말정산, 폐업 정리용 묶음 조회를 본인 승인으로 받아오는 Node.js 라이브러리 | Bundled Korean checks for career verification, driver hiring, business loans, rehabilitation, year-end tax and closure.",
   "keywords": [
     "korean",
